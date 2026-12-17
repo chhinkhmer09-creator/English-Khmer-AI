@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)" />
+  <text x="256" y="235" font-family="sans-serif" font-weight="bold" font-size="130" text-anchor="middle" fill="#ffffff">EN</text>
+  <text x="256" y="370" font-family="sans-serif" font-weight="bold" font-size="115" text-anchor="middle" fill="#99f6e4">ខ្មែរ</text>
+</svg>

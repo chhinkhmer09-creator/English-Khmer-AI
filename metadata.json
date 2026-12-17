@@ -1,0 +1,6 @@
+{
+  "name": "English Khmer AI",
+  "description": "Android-first English-Khmer learning, translation, and AI teacher application.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

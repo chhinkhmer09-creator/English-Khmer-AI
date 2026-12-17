@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "English Khmer AI",
+  "short_name": "EK AI",
+  "description": "កម្មវិធីរៀនភាសាអង់គ្លេស និងបកប្រែភាសាខ្មែរ ដោយឥតគិតថ្លៃ ជាមួយគ្រូ AI និងមេរៀនក្រៅបណ្តាញ។",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1e40af",
+  "theme_color": "#1e40af",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
